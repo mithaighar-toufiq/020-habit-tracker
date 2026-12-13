@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#020 Habit Tracker — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg viewBox="0 0 64 64" aria-label="Habit tracker logo"><path d="M10 46 a22 22 0 0 1 44 0" fill="none" stroke="#f2c14e" stroke-width="5"/><path d="M32 12 V4 M14 22 L8 16 M50 22 L56 16" stroke="#f5c9a8" stroke-width="4" stroke-linecap="round"/><path d="M6 52 H58" stroke="#fdf3e7" stroke-width="4" stroke-linecap="round"/></svg>
+<div><h1>#020 &nbsp;Habit Tracker</h1><div class="sub">Intermediate &middot; Daily check-ins &amp; streaks</div></div>
+</header>
+<main>
+<section class="stats" id="stats"></section>
+<div class="layout">
+<div>
+<section class="card"><h2 id="formTitle">Add a habit</h2>
+<form id="habitForm" novalidate>
+<label for="hName">Habit name *</label><input id="hName" placeholder="e.g. Read 20 minutes">
+<label for="hCat">Category</label><select id="hCat"><option>Health</option><option>Learning</option><option>Work</option><option>Mind</option><option>Home</option><option>Other</option></select>
+<label for="hTarget">Target days per week (1–7) *</label><input id="hTarget" type="number" min="1" max="7" step="1" value="5">
+<div id="msg" role="alert"></div>
+<button type="submit" id="saveBtn">Add habit</button>
+<button type="button" class="ghost" id="cancelBtn" hidden>Cancel edit</button>
+</form>
+<hr><p class="meta">Your habits and check-ins stay in this browser (localStorage). Nothing is sent anywhere.</p>
+<button class="ghost" id="seedBtn">Load sample habits</button>
+<button class="ghost" id="clearBtn">Clear all</button>
+</section>
+<section class="card"><h2>Last 7 days</h2><p class="meta">Habits completed per day across all habits.</p><canvas id="chart" width="520" height="230"></canvas></section>
+</div>
+<section><h2 style="margin-top:2px">My habits <span class="meta" id="todayLabel"></span></h2><div id="habits"></div></section>
+</div>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>

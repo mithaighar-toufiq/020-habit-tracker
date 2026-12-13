@@ -1,0 +1,27 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Verdana,sans-serif;background:#fdf3e7;color:#33241a}
+header{background:#8c3b1b;color:#fdf3e7;padding:24px 5vw;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header svg{width:52px;height:52px}h1{margin:0;font-family:Georgia,serif;font-size:clamp(23px,4vw,36px)}
+.sub{letter-spacing:2px;font-size:11px;text-transform:uppercase;color:#f5c9a8;margin-top:5px}
+main{max-width:1150px;margin:auto;padding:20px 4vw 40px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px;margin-bottom:16px}
+.stat{background:#fffaf2;border:1px solid #ecd3b8;border-top:5px solid #d97b36;padding:14px}.stat b{font-size:27px;display:block}.stat span{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#8a6f5c}
+.layout{display:grid;grid-template-columns:320px 1fr;gap:16px;align-items:start}@media(max-width:860px){.layout{grid-template-columns:1fr}}
+.card{background:#fffaf2;border:1px solid #ecd3b8;padding:18px;margin-bottom:16px}h2{margin:0 0 12px;font-size:19px}
+label{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#8a6f5c;display:block;margin:12px 0 5px}
+input,select{width:100%;padding:10px;border:1px solid #c9a98c;background:#fff;font:inherit}
+button{cursor:pointer;border:1px solid #8c3b1b;background:#8c3b1b;color:#fff;padding:10px 15px;font:inherit}
+button.ghost{background:transparent;color:#8c3b1b}button.small{padding:5px 9px;font-size:12px;margin:2px}
+#msg{min-height:20px;font-size:13px;margin-top:9px}.err{color:#9c2b1d}.ok{color:#17603c}
+.habit{border:1px solid #ecd3b8;border-left:6px solid #d97b36;background:#fff;padding:15px;margin-bottom:12px}
+.habit h3{margin:0 0 4px}.meta{color:#8a6f5c;font-size:13px}
+.week{display:flex;gap:7px;margin:12px 0;flex-wrap:wrap}
+.day{width:46px;text-align:center}
+.day button{width:42px;height:42px;border-radius:50%;padding:0;background:#fff;color:#8c3b1b;font-weight:700}
+.day button.done{background:#2d8a4e;border-color:#2d8a4e;color:#fff}
+.day button.today{outline:3px solid #f2c14e}
+.day span{display:block;font-size:10.5px;color:#8a6f5c;margin-top:4px;text-transform:uppercase}
+.progress{height:10px;background:#f0ddc4;border-radius:6px;overflow:hidden;margin:8px 0}
+.progress i{display:block;height:100%;background:#2d8a4e}
+canvas{width:100%;height:230px;display:block}
+.empty{padding:32px;text-align:center;color:#8a6f5c;border:1px dashed #c9a98c;background:#fffaf2}
+footer{text-align:center;padding:22px;border-top:1px solid #ecd3b8}
